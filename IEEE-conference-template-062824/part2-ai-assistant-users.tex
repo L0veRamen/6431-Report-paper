@@ -1,0 +1,14 @@
+\subsection{Do Users Write More Insecure Code with AI Assistants?}
+\label{sec:ai-assistant-users}
+
+\subsubsection{Motivation}
+Perry et al.~\cite{perry2023insecure} ask whether programmers write less secure code when they use an AI assistant and whether they trust its output. Earlier work tested model suggestions on their own, not the code users actually submit after accepting or editing those suggestions.
+
+\subsubsection{Methodology}
+The authors ran a randomized user study with 47 participants, mostly university students. Thirty-three used an assistant based on OpenAI's codex-davinci-002 model, and 14 formed a control group without it. Participants completed five security-related tasks in Python, JavaScript, and C, covering encryption, signing, file-path restriction, SQL insertion, and string formatting. Submissions were graded for security, participants rated their own solutions, and all assistant queries were logged~\cite[Secs.~3--4]{perry2023insecure}.
+
+\subsubsection{Findings}
+Participants with the assistant wrote less secure code on four of the five tasks. For signing, 3\% of their submissions were secure compared with 21\% in the control group, and for the SQL task, 36\% were vulnerable to SQL injection compared with 7\%. They also used trivial ciphers more often, yet tended to rate their answers as more secure. Participants who trusted the assistant less and refined their prompts were more likely to submit secure code~\cite[Secs.~4--6]{perry2023insecure}.
+
+\subsubsection{Conclusions}
+The small, mostly student sample, the timed lab setting, and the single 2022 model limit how far the exact rates generalize. The gap between perceived and actual security is the main lesson, since confidence rose while security fell. Reviewers should therefore check AI-assisted code against its security requirements rather than trust the author's confidence~\cite[Secs.~7--8]{perry2023insecure}.
