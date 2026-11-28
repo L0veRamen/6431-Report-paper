@@ -1,6 +1,6 @@
 # Large Language Models in Software Security: Vulnerability Introduction, Detection, and Repair
 
-SOEN6431 course report, Group 7: Chen Qian, Seyed Amir Kiarash Abbasi, and Yourun Lan.
+SOEN6431 course report, Group 7: Chen Qian, Seyed Amir Kiarash Abbasi, Syeda Fatima, and Yourun Lan.
 
 ## Overview
 
@@ -23,12 +23,13 @@ The report proposes an offline trial comparing human review, LLM review without 
 ## LaTeX Sources
 
 - The main document contains the title page, contributions table, abstract, introduction, background, discussion, and conclusions. [Main LaTeX source](IEEE-conference-template-062824/IEEE-conference-template-062824.tex)
+- Part 2 reviews how AI coding assistants affect the security of user-written code (Syeda Fatima). [Part 2 source](IEEE-conference-template-062824/part2-ai-assistant-users.tex)
 - Part 3 reviews package hallucinations by code-generating LLMs (Yourun Lan). [Part 3 source](IEEE-conference-template-062824/part3-package-hallucinations.tex)
 - Part 4 reviews the SecLLMHolmes vulnerability detection and reasoning benchmark (Chen Qian). [Part 4 source](IEEE-conference-template-062824/part4-vulnerability-detection.tex)
 - Part 5 reviews zero-shot vulnerability repair (Seyed Amir Kiarash Abbasi). [Part 5 source](IEEE-conference-template-062824/part5-vulnerability-repair.tex)
 - The bibliography contains publication details for all five studies. [BibTeX references](IEEE-conference-template-062824/references.bib)
 
-**Draft status.** The introduction, background, discussion, conclusions, and the individual reviews for Parts 3, 4, and 5 are written. The individual reviews for Parts 1 and 2 are pending, and their contributors are not yet assigned in the contributions table.
+**Draft status.** The introduction, background, discussion, conclusions, and the individual reviews for Parts 2, 3, 4, and 5 are written. The individual review for Part 1 is pending, and its contributor is not yet assigned in the contributions table.
 
 ## Build the PDF
 
