@@ -1,6 +1,6 @@
 # Large Language Models in Software Security: Vulnerability Introduction, Detection, and Repair
 
-SOEN6431 course report, Group 7: Chen Qian, Seyed Amir Kiarash Abbasi, Syeda Fatima, and Yourun Lan.
+SOEN6431 course report, Group 7: Chen Qian, Aakarsh Dhar, Seyed Amir Kiarash Abbasi, Syeda Fatima, and Yourun Lan.
 
 ## Overview
 
