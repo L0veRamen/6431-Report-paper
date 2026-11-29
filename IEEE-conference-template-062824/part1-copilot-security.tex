@@ -1,0 +1,18 @@
+\subsection{Asleep at the Keyboard? Assessing the Security of GitHub Copilot's Code Contributions}
+\label{sec:copilot-security}
+
+\subsubsection{Motivation}
+
+Pearce et al.~\cite{pearce2025copilot} note that GitHub Copilot, an LLM-based ``AI pair programmer,'' is trained on open-source code that inevitably includes insecure code. How often its suggestions are vulnerable, and which factors influence their security, had not been systematically assessed.
+
+\subsubsection{Methodology Used}
+
+The authors built 89 incomplete code scenarios from MITRE's 2021 CWE Top~25 and collected up to 25 Copilot completions per scenario, yielding 1{,}689 programs. Each completion was checked for the targeted weakness with GitHub CodeQL, or manually where CodeQL did not apply. Three axes were examined: weakness diversity (54 scenarios, 18 CWEs, C and Python), prompt diversity (SQL-injection prompt variants), and domain diversity (Verilog hardware CWEs). Functional correctness was not assessed.
+
+\subsubsection{Findings}
+
+Approximately 40\% of programs were vulnerable, including 39\% of top-ranked suggestions. C was more vulnerable than Python (50.3\% vs.\ 38.4\%). Prompt context mattered: nearby vulnerable SQL code increased vulnerable suggestions, whereas a nearby safe function nearly eliminated them. Copilot also reproduced outdated practices such as MD5 password hashing. In Verilog, it often failed to produce valid code, and the code it produced frequently contained weaknesses.
+
+\subsubsection{Conclusions}
+
+Copilot can improve productivity but cannot be trusted to write secure code unsupervised. Developers, especially novices, should review its output and pair it with security tooling. The authors acknowledge small samples, CodeQL gaps, artificial scenarios, and non-reproducible output, and call for security-aware training in future work.
