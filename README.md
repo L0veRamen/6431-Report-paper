@@ -28,7 +28,7 @@ The report proposes an offline trial comparing human review, LLM review without 
 ## LaTeX Sources
 
 - The main document contains the title page, contributions table, abstract, introduction, background, discussion, and conclusions. [Main LaTeX source](IEEE-conference-template-062824/IEEE-conference-template-062824.tex)
-- Part 1 reviews Asleep at Keyboard? Assessing the Security of Github Copilot's Code Contributions (Aakarsh Dhar).[Part 1 source](IEEE-conference-template-062824/part1-copilot-security.tex)
+- Part 1 reviews Asleep at Keyboard? Assessing the Security of Github Copilot's Code Contributions (Aakarsh Dhar). [Part 1 source](IEEE-conference-template-062824/part1-copilot-security.tex)
 - Part 2 reviews how AI coding assistants affect the security of user-written code (Syeda Fatima). [Part 2 source](IEEE-conference-template-062824/part2-ai-assistant-users.tex)
 - Part 3 reviews package hallucinations by code-generating LLMs (Yourun Lan). [Part 3 source](IEEE-conference-template-062824/part3-package-hallucinations.tex)
 - Part 4 reviews the SecLLMHolmes vulnerability detection and reasoning benchmark (Chen Qian). [Part 4 source](IEEE-conference-template-062824/part4-vulnerability-detection.tex)
